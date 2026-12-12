@@ -1,0 +1,12 @@
+! Title: Bilibili Live Blocker
+! Description: Hide Bilibili homepage live recommendations and fix card alignment.
+! Version: 1.0.0
+! Expires: 7 days
+! License: MIT
+! Hide the outer live recommendation card container.
+www.bilibili.com##div:has(> .floor-card:only-child #channel-icon-live)
+www.bilibili.com##div:has(> .floor-card:only-child .living)
+www.bilibili.com##div:has(> .floor-card:only-child a[href*="live.bilibili.com/"])
+! Normalize card margins and row spacing after reflow.
+www.bilibili.com##.recommended-container_floor-aside .container > *:style(margin-top: 0 !important;)
+www.bilibili.com##.recommended-container_floor-aside .container:style(row-gap: 32px !important;)
